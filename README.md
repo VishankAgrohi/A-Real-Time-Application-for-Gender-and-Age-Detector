@@ -1,0 +1,2 @@
+# A-Real-Time-Application-for-Gender-and-Age-Detector
+This project uses the UTKFace dataset and a Convolutional Neural Network (CNN) to predict age and gender from facial images. Images are preprocessed by resizing, converting to grayscale, and normalizing pixel values. The CNN learns facial features and performs gender classification and age prediction, achieving accurate results on unseen images.
